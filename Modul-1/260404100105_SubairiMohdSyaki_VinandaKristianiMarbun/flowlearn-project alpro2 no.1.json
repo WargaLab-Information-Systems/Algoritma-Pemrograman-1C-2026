@@ -1,0 +1,308 @@
+{
+  "version": "7.0",
+  "nodes": [
+    {
+      "id": 1,
+      "type": "start",
+      "text": "Start",
+      "x": 84,
+      "y": 10,
+      "w": 150,
+      "h": 58
+    },
+    {
+      "id": 2,
+      "type": "input",
+      "text": "password",
+      "x": 66,
+      "y": 100,
+      "w": 190,
+      "h": 70
+    },
+    {
+      "id": 4,
+      "type": "process",
+      "text": "nilai_pelacak_awal = digit1*digit3",
+      "x": 395,
+      "y": 200,
+      "w": 180,
+      "h": 66
+    },
+    {
+      "id": 5,
+      "type": "decision",
+      "text": "digit2 % 2 = 0",
+      "x": 425,
+      "y": 312,
+      "w": 122,
+      "h": 122
+    },
+    {
+      "id": 6,
+      "type": "process",
+      "text": "nilai_pelacak = nilai_pelacak_awal+25",
+      "x": 72,
+      "y": 430,
+      "w": 215,
+      "h": 66
+    },
+    {
+      "id": 7,
+      "type": "process",
+      "text": "nilai_pelacak = nilai_pelacak_awal-digit2",
+      "x": 640,
+      "y": 428,
+      "w": 180,
+      "h": 66
+    },
+    {
+      "id": 8,
+      "type": "decision",
+      "text": "nilai_pelacak % 3 == 0",
+      "x": 427,
+      "y": 521,
+      "w": 122,
+      "h": 122
+    },
+    {
+      "id": 9,
+      "type": "process",
+      "text": "nilai_pelacak_akhir = nilai_pelacak/3",
+      "x": 670,
+      "y": 599,
+      "w": 180,
+      "h": 66
+    },
+    {
+      "id": 10,
+      "type": "process",
+      "text": "nilai_pelacak_akhir = nilai_pelacak*2",
+      "x": 63,
+      "y": 606,
+      "w": 180,
+      "h": 66
+    },
+    {
+      "id": 11,
+      "type": "decision",
+      "text": "nilai_pelacak_akhir > 50",
+      "x": 426,
+      "y": 704,
+      "w": 122,
+      "h": 122
+    },
+    {
+      "id": 13,
+      "type": "decision",
+      "text": "nilai_pelacak_akhir > 20",
+      "x": 748,
+      "y": 703,
+      "w": 122,
+      "h": 122
+    },
+    {
+      "id": 16,
+      "type": "decision",
+      "text": "nilai_pelacak_akhir % 2 == 0",
+      "x": 553,
+      "y": 1085,
+      "w": 122,
+      "h": 122
+    },
+    {
+      "id": 22,
+      "type": "process",
+      "text": "digit1 = (password - password % 100) / 100; digit2 = (password % 100 - password % 10 ) / 10; digit3 = password % 10",
+      "x": 30,
+      "y": 199,
+      "w": 270,
+      "h": 156
+    },
+    {
+      "id": 23,
+      "type": "process",
+      "text": "status_password = \"kategori A\"",
+      "x": 61,
+      "y": 846,
+      "w": 180,
+      "h": 66
+    },
+    {
+      "id": 24,
+      "type": "process",
+      "text": "status_password = \"kategori B\"",
+      "x": 522,
+      "y": 905,
+      "w": 180,
+      "h": 66
+    },
+    {
+      "id": 25,
+      "type": "process",
+      "text": "status_password = \"password di tolak\"",
+      "x": 987,
+      "y": 883,
+      "w": 180,
+      "h": 66
+    },
+    {
+      "id": 26,
+      "type": "process",
+      "text": "siklus = \"siklus ganjil\"",
+      "x": 902,
+      "y": 1293,
+      "w": 180,
+      "h": 66
+    },
+    {
+      "id": 27,
+      "type": "process",
+      "text": "siklus = \"siklus genap\"",
+      "x": 94,
+      "y": 1312,
+      "w": 180,
+      "h": 66
+    },
+    {
+      "id": 29,
+      "type": "output",
+      "text": "\"digit pertama : \", digit1; \"digit kedua : \", digit2; \"digit ketiga : \" , digit3; \"nilai pelacak awal : \", nilai_pelacak_awal; \"nilai pelacak tahap 1 : \", nilai_pelacak; \"nilai pelacak  akhir : \", nilai_pelacak_akhir; \"status password : \", status_password; \"siklus : \"; siklus",
+      "x": 364,
+      "y": 1406,
+      "w": 415,
+      "h": 295
+    },
+    {
+      "id": 35,
+      "type": "end",
+      "text": "End",
+      "x": 492,
+      "y": 1773,
+      "w": 150,
+      "h": 58
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 2,
+      "branch": null
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "branch": null
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "branch": "true"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "branch": "false"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "branch": null
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "branch": null
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "branch": "true"
+    },
+    {
+      "from": 8,
+      "to": 10,
+      "branch": "false"
+    },
+    {
+      "from": 9,
+      "to": 11,
+      "branch": null
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "branch": null
+    },
+    {
+      "from": 11,
+      "to": 13,
+      "branch": "false"
+    },
+    {
+      "from": 2,
+      "to": 22,
+      "branch": null
+    },
+    {
+      "from": 22,
+      "to": 4,
+      "branch": null
+    },
+    {
+      "from": 11,
+      "to": 23,
+      "branch": "true"
+    },
+    {
+      "from": 23,
+      "to": 16,
+      "branch": null
+    },
+    {
+      "from": 13,
+      "to": 24,
+      "branch": "true"
+    },
+    {
+      "from": 24,
+      "to": 16,
+      "branch": null
+    },
+    {
+      "from": 13,
+      "to": 25,
+      "branch": "false"
+    },
+    {
+      "from": 25,
+      "to": 16,
+      "branch": null
+    },
+    {
+      "from": 16,
+      "to": 27,
+      "branch": "true"
+    },
+    {
+      "from": 16,
+      "to": 26,
+      "branch": "false"
+    },
+    {
+      "from": 26,
+      "to": 29,
+      "branch": null
+    },
+    {
+      "from": 27,
+      "to": 29,
+      "branch": null
+    },
+    {
+      "from": 29,
+      "to": 35,
+      "branch": null
+    }
+  ],
+  "nextId": 36
+}
